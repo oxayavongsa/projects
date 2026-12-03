@@ -34,8 +34,7 @@ This repo began as a home for coursework from the **M.S. in Applied Artificial I
 ### Deep learning, NLP & computer vision
 | Project | What it is |
 |---|---|
-| [nlp-context-aware-chatbot](https://github.com/oxayavongsa/nlp-context-aware-chatbot) | AAI-520 NLP: a multi-turn T5 chatbot trained on the Cornell Movie-Dialogs Corpus. |
-| [generative-ai-chatbot](https://github.com/oxayavongsa/generative-ai-chatbot) | Streamlit chatbot app that serves a T5 model, with gTTS text-to-speech. |
+| [generative-ai-chatbot](https://github.com/oxayavongsa/generative-ai-chatbot) | AAI-520 NLP: T5-small fine-tuned on the Cornell Movie-Dialogs Corpus ([training](https://github.com/oxayavongsa/generative-ai-chatbot/tree/main/training)), served in a voice-enabled Streamlit app with gTTS. |
 | [cv-image-to-text-ocr](https://github.com/oxayavongsa/cv-image-to-text-ocr) | AAI-521 Computer Vision: an OCR pipeline using EasyOCR and TrOCR. |
 | [AAI-511-Final-Project](https://github.com/zainnobody/AAI-511-Final-Project) | AAI-511 team project (hosted by a teammate): classical-composer classification from MIDI with LSTM and CNN models. |
 
