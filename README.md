@@ -43,15 +43,12 @@ This repo began as a home for coursework from the **M.S. in Applied Artificial I
 | Project | What it is |
 |---|---|
 | [iot-smarthouse-energy](https://github.com/oxayavongsa/iot-smarthouse-energy) | AAI-530 final project forecasting smart-home conditions with LSTM, CNN and SARIMAX, plus a Tableau dashboard. |
-| [aai-iot-cleaning-and-eda](https://github.com/oxayavongsa/aai-iot-cleaning-and-eda) | Course lab: cleaning and EDA of 2M+ minute-level household power readings. |
-| [aai-iot-linear-regression](https://github.com/oxayavongsa/aai-iot-linear-regression) | Course lab: streaming weighted linear regression with a forgetting factor for 5-minute-ahead power forecasts. |
-| [aai-iot-lstm](https://github.com/oxayavongsa/aai-iot-lstm) | Course lab: stacked-LSTM power forecasting, benchmarked against the regression baseline. |
+| [aai-iot-household-power](https://github.com/oxayavongsa/aai-iot-household-power) | Three course labs on 2M+ minute-level household power readings: cleaning & EDA, streaming weighted regression, and stacked-LSTM 5-minute-ahead forecasts. |
 
 ### AI agents & automation
 | Project | What it is |
 |---|---|
-| [ai-agents](https://github.com/oxayavongsa/ai-agents) | Python automations that run a small business's admin every morning: ad-rotation tracking, ad-queue checks, quote estimates. |
-| [ai-automation-portfolio](https://github.com/oxayavongsa/ai-automation-portfolio) | Scheduled AI agents, MCP pipelines, web apps and sites, with a [live demo site](https://oxayavongsa.github.io/ai-automation-portfolio/). |
+| [ai-automation-portfolio](https://github.com/oxayavongsa/ai-automation-portfolio) | Scheduled AI agents, MCP pipelines, web apps and sites, with a [live demo site](https://oxayavongsa.github.io/ai-automation-portfolio/). Includes the [Python admin agents](https://github.com/oxayavongsa/ai-automation-portfolio/tree/main/agents/python-admin-agents) that run notary admin every morning. |
 
 ## Archived project branches
 
