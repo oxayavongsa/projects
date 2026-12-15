@@ -29,7 +29,7 @@ This repo began as a home for coursework from the **M.S. in Applied Artificial I
 | [mental-health-risk-modeling](https://github.com/oxayavongsa/mental-health-risk-modeling) | Three-class risk predictor comparing logistic regression, a TabNet-style neural network and a soft-voting ensemble, with a Gradio UI. |
 | [ml-vehicle-fraud-detection](https://github.com/oxayavongsa/ml-vehicle-fraud-detection) | Vehicle-insurance claim fraud detection on 15,420 claims, using SMOTE, Isolation Forest, XGBoost, CatBoost and other tuned classifiers. |
 | [real-estate-tier-classification](https://github.com/oxayavongsa/real-estate-tier-classification) | AAI-501 project that classifies U.S. listings into pricing tiers with multiple classification algorithms. |
-| [end-to-end-statistical-analysis](https://github.com/Aaron-m-ram/end-to-end-statistical-analysis) | Team project (hosted by a teammate): end-to-end statistical analysis in Jupyter. |
+| [end-to-end-statistical-analysis](https://github.com/Aaron-m-ram/end-to-end-statistical-analysis) | AAI-500 team project (hosted by a teammate): end-to-end statistical analysis of U.S. heart-disease mortality rates in Jupyter ([video](https://youtu.be/60hwrqdN15Y)). |
 
 ### Deep learning, NLP & computer vision
 | Project | What it is |
@@ -48,6 +48,15 @@ This repo began as a home for coursework from the **M.S. in Applied Artificial I
 | Project | What it is |
 |---|---|
 | [ai-automation-portfolio](https://github.com/oxayavongsa/ai-automation-portfolio) | Scheduled AI agents, MCP pipelines, web apps and sites, with a [live demo site](https://oxayavongsa.github.io/ai-automation-portfolio/). Includes the [Python admin agents](https://github.com/oxayavongsa/ai-automation-portfolio/tree/main/agents/python-admin-agents) that run notary admin every morning. |
+
+## Presentations
+
+Talks without a code repo, recorded for the M.S. in Applied AI.
+
+| Video | What it covers |
+|---|---|
+| [Ethical Issues in Facial Recognition Technology (group)](https://youtu.be/csyyeDAeJpk) | Team presentation on the ethics of facial recognition: privacy, consent, bias in accuracy across groups, and how it is used in policing and surveillance. |
+| [Facial Recognition Technology: Individual Perspective](https://youtu.be/5UUQeNzEHTA) | My own take on the same topic: where the technology helps, where it causes harm, and the safeguards it needs. |
 
 ## Archived project branches
 
