@@ -55,8 +55,8 @@ Talks without a code repo, recorded for the M.S. in Applied AI.
 
 | Video | What it covers |
 |---|---|
-| [Ethical Issues in Facial Recognition Technology (group)](https://youtu.be/csyyeDAeJpk) | Team presentation on the ethics of facial recognition: privacy, consent, bias in accuracy across groups, and how it is used in policing and surveillance. |
-| [Facial Recognition Technology: Individual Perspective](https://youtu.be/5UUQeNzEHTA) | My own take on the same topic: where the technology helps, where it causes harm, and the safeguards it needs. |
+| [Ethical Issues in Facial Recognition Technology (group)](https://youtu.be/csyyeDAeJpk) | Group presentation on the ethical issues raised by facial recognition technology. |
+| [Facial Recognition Technology: Individual Perspective](https://youtu.be/5UUQeNzEHTA) | My individual presentation on facial recognition technology and its ethics. |
 
 ## Archived project branches
 
